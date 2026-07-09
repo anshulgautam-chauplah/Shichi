@@ -1,0 +1,6 @@
+{
+  "name": "Words from the Heart",
+  "description": "A beautiful, story-style expression of feelings and memories, protected for a special someone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
